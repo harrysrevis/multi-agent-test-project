@@ -23,7 +23,6 @@ A Turborepo-based playground for experimenting with a minimal multi-agent orches
 | `packages/shared` | Library | Error classes, Zod schemas (`runTask`, `routerDecision`, `calculatorTool`), UUID/time utilities, and shared typing. |
 | `packages/ui` | Library | Small React component kit (Button/Card/Code) shared by the Next.js apps. |
 | `packages/eslint-config`, `packages/typescript-config` | Config packages | Centralized lint/tsconfig presets consumed across the workspace. |
-| `docs/` | Content | Additional documentation assets (currently unused). |
 
 ## How the Multi-Agent Runtime Works
 1. **Router decision**: `RouterAgent` normalizes the incoming task, currently defaulting to the `writer` agent while flagging math-heavy prompts.
